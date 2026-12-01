@@ -16,9 +16,6 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Set `DJANGO_SECRET_KEY` before running management commands; see the repository
-README for a local development example.
-
 Windows PowerShell activation:
 
 ```powershell
